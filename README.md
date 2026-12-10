@@ -31,8 +31,8 @@ R, using haven, dplyr, mice, car, performance, quantreg, cluster, ggplot2, corrp
 Group project, five authors, Cairo University Faculty of Economics and Political Science, supervised by Dr. Wafaa Ibrahim.
 
 ## Files
-- `lfs_unemployment_analysis.R` - the full analysis: imports the two survey files, merges and cleans them, imputes income, runs OLS and its diagnostics, the quantile regression, and the cluster analysis.
-- `project-report.pdf` - the written report.
+- `lfs_Uneployment_Analysis.R` - the full analysis: imports the two survey files, merges and cleans them, imputes income, runs OLS and its diagnostics, the quantile regression, and the cluster analysis.
+- `Project-Report.pdf` - the written report.
 
 ## Reproducing it
 The script reads `Egypt 2024-LFS HH-V1.sav` and `Egypt 2024-LFS IND-V1.sav` and writes `merged_data.csv`. The survey files are not included here; get them from the official Labor Force Survey release.
